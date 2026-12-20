@@ -1,0 +1,33 @@
+config_version=5
+
+[application]
+
+config/name="Ernteglück"
+config/version="0.1.0"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.8", "Forward Plus")
+config/icon="res://icon.svg"
+boot_splash/show_image=false
+boot_splash/bg_color=Color(0.36, 0.58, 0.27, 1)
+
+[autoload]
+
+S="*res://scripts/state.gd"
+Music="*res://scripts/music.gd"
+Sfx="*res://scripts/sfx.gd"
+
+[display]
+
+window/size/viewport_width=1600
+window/size/viewport_height=900
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+anti_aliasing/quality/msaa_3d=2
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=3
+
+[audio]
+
+driver/output_latency=30

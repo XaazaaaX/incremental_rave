@@ -1,0 +1,6 @@
+# Godot-Zwischenspeicher, Programme und fertige Spiele
+.godot/
+/tools/
+/build/
+# Klänge werden von den Skripten in farm/audio erzeugt
+*.wav
