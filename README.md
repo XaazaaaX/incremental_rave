@@ -28,6 +28,15 @@ tools/godot/Godot_v4.8-stable_win64_console.exe --headless --path farm --import
 bash build.sh farm
 ```
 
+## Bauen (macOS)
+
+Nötig sind Node.js, `/Applications/Godot.app` und die passenden Export-Vorlagen
+(Editor → Editor → Export-Vorlagen verwalten). Anderer Godot-Pfad: `GODOT=/pfad/zu/Godot ./build_mac.sh`.
+
+```bash
+./build_mac.sh   # erzeugt Klänge falls nötig, importiert und baut build/Ernteglueck.app
+```
+
 `check.sh` prüft, ob alle Skripte laden. `test.sh` testet die gebaute EXE: Balance, Bedienung, Bilder und Ton.
 
 ## Steuerung
